@@ -1,0 +1,655 @@
+02. Introduction to PostgreSQL
+	(1920, 1080) | 01. Installing PostgreSQL on Mac.mp4
+	(1920, 1080) | 02. Installing PostgreSQL on Windows.mp4
+	(1920, 1080) | 03. Configure pgAdmin 4 client.mp4
+	(1920, 1080) | 04. Creating a Database User.mp4
+	(1920, 1080) | 05. Creating a Database.mp4
+	(1920, 1080) | 06. Running a query in pgAdmin tool.mp4
+	(1920, 1080) | 07. Install sample data files on server.mp4
+	(1920, 1080) | 08. Install Human Resources (hr) database.mp4
+	(1920, 1080) | 09. Install sample stocks market data.mp4
+	(1920, 1080) | 10. Install northwind database.mp4
+	(1920, 1080) | 11. Drop a database.mp4
+03. Creating and Modifying Tables
+	(1920, 1080) | 01. Movie Database Structure.mp4
+	(1920, 1080) | 02. Creating the movie database and a actors table.mp4
+	(1920, 1080) | 03. Creating the directors table.mp4
+	(1920, 1080) | 04. Creating the movies table with a foreign key.mp4
+	(1920, 1080) | 05. Creating the movies_revenues table.mp4
+	(1920, 1080) | 06. Creating a Junction table with movies and actors tables.mp4
+	(1920, 1080) | 07. Install sample data for 'movies' database.mp4
+	(1920, 1080) | 09. Using pgAdmin - Create and modify a table.mp4
+	(1920, 1080) | 10. Using pgAdmin - View table structure, and create column.mp4
+	(1920, 1080) | 11. Using pgAdmin - Rename, delete and change the data type of a column.mp4
+	(1920, 1080) | 12. Deleting tables from a database.mp4
+04. Modifying Data in the tables
+	(1920, 1080) | 01. Insert a data into table.mp4
+	(1920, 1080) | 02. Insert multiple records into a table.mp4
+	(1920, 1080) | 03. Insert a data that had quotes.mp4
+	(1920, 1080) | 04. Use RETURNING to get info on added rows.mp4
+	(1920, 1080) | 05. Update data in a table.mp4
+	(1920, 1080) | 06. Updating a row and returning the updated row.mp4
+	(1920, 1080) | 07. Updating all records in a table.mp4
+	(1920, 1080) | 08. Delete data from a table.mp4
+	(1920, 1080) | 09. Using UPSERT.mp4
+05. Querying Data
+	(1920, 1080) | 01. Select all data from a table.mp4
+	(1920, 1080) | 02. Selecting specific columns from a table.mp4
+	(1920, 1080) | 03. Adding Aliases to columns in a table.mp4
+	(1920, 1080) | 04. Using SELECT statement for expressions.mp4
+	(1920, 1080) | 05. Using ORDER BY to sort records.mp4
+	(1920, 1080) | 06. Using ORDER BY with alias column name.mp4
+	(1920, 1080) | 07. Using ORDER BY to sort rows by expressions.mp4
+	(1920, 1080) | 08. Using ORDER BY with column name or column number.mp4
+	(1920, 1080) | 09. Using ORDER BY with NULL values.mp4
+	(1920, 1080) | 10. Using DISTINCT for selecting distinct values.mp4
+06. Filtering Data
+	(1920, 1080) | 01. Comparison, Logical and Arithmetic operators.mp4
+	(1920, 1080) | 02. AND operator.mp4
+	(1920, 1080) | 03. OR operator.mp4
+	(1920, 1080) | 04. Combining AND, OR operators.mp4
+	(1920, 1080) | 05. What goes before and after WHERE clause.mp4
+	(1920, 1080) | 06. Execution order with AND, OR operators.mp4
+	(1920, 1080) | 07. Can we use column aliases with WHERE.mp4
+	(1920, 1080) | 08. Order of execution of WHERE, SELECT and ORDER BY clauses.mp4
+	(1920, 1080) | 09. Using Logical operators.mp4
+	(1920, 1080) | 10. Using LIMIT and OFFSET.mp4
+	(1920, 1080) | 11. Using FETCH.mp4
+	(1920, 1080) | 12. Using IN, NOT IN.mp4
+	(1920, 1080) | 13. Using BETWEEN and NOT BETWEEN.mp4
+	(1920, 1080) | 14. Using LIKE and ILIKE.mp4
+	(1920, 1080) | 15. Using IS NULL and IS NOT NULL keywords.mp4
+	(1920, 1080) | 16. Concatenation techniques.mp4
+	(1920, 1080) | 17. Concatenation with , CONCAT and CONCAT_WS.mp4
+07. PostgreSQL Data types
+	(1920, 1080) | 01. Boolean.mp4
+	(1920, 1080) | 02. CHAR, VARCHAR and TEXT.mp4
+	(1920, 1080) | 03. NUMERIC.mp4
+	(1920, 1080) | 04. DECIMALS.mp4
+	(1920, 1080) | 05. Selecting Numbers data types.mp4
+	(1920, 1080) | 06. DateTime data types.mp4
+	(1920, 1080) | 07. DATE.mp4
+	(1920, 1080) | 08. TIME.mp4
+	(1920, 1080) | 09. TIMESTAMP and TIMESTAMPTZ.mp4
+	(1920, 1080) | 10. UUID.mp4
+	(1920, 1080) | 11. Array.mp4
+	(1920, 1080) | 12. hstore.mp4
+	(1920, 1080) | 13. JSON.mp4
+	(1920, 1080) | 14. Network Addresses.mp4
+08. Modifying Table Structures, Add constraints
+	(1920, 1080) | 01. Creating sample database 'mydata', adding columns.mp4
+	(1920, 1080) | 02. Modify Table Structures, AddModify Columns.mp4
+	(1920, 1080) | 03. Add constraints to columns.mp4
+09. Data type conversions
+	(1920, 1080) | 01. What is a data type conversion.mp4
+	(1920, 1080) | 02. Using CAST for data conversions.mp4
+	(1920, 1080) | 03. Implicit to Explicit conversions.mp4
+	(1920, 1080) | 04. Table data conversion.mp4
+10. Conversion Functions
+	(1920, 1080) | 01. to_char.mp4
+	(1920, 1080) | 02. to_number.mp4
+	(1920, 1080) | 03. to_date.mp4
+	(1920, 1080) | 04. to_timestamp.mp4
+11. User-defined Data Types
+	(1920, 1080) | 01. CREATE DOMAIN - Create a DOMAIN data type, create an address.mp4
+	(1920, 1080) | 02. CREATE DOMAIN - Create a data type for a positive number.mp4
+	(1920, 1080) | 03. CREATE DOMAIN - Create a postal code validation data type.mp4
+	(1920, 1080) | 04. CREATE DOMAIN - Create a domain data type for an email validation.mp4
+	(1920, 1080) | 05. CREATE DOMAIN - Create a Enum or Set of values domain data type.mp4
+	(1920, 1080) | 06. CREATE DOMAIN - Get the list of all DOMAIN data types.mp4
+	(1920, 1080) | 07. CREATE DOMAIN - How to drop a domain data type.mp4
+	(1920, 1080) | 08. CREATE TYPE - Create a composite address object.mp4
+	(1920, 1080) | 09. CREATE TYPE - Create a composite inventory_item data type.mp4
+	(1920, 1080) | 10. CREATE TYPE - Create an ENUM data type and see how to drop a data type.mp4
+	(1920, 1080) | 11. ALTER TYPE - Alter a composite data type, change schema and more.mp4
+	(1920, 1080) | 12. ALTER TYPE - Alter an ENUM data type.mp4
+	(1920, 1080) | 13. Update an ENUM data in production server.mp4
+	(1920, 1080) | 14. An ENUM with a DEFAULT value in a table.mp4
+	(1920, 1080) | 15. Create a type if not exists using a PLpgSQL function.mp4
+12. Explore PostgreSQL Constraints
+	(1920, 1080) | 01. Introduction to constraints.mp4
+	(1920, 1080) | 02. NOT NULL constraint.mp4
+	(1920, 1080) | 03. UNIQUE constraint.mp4
+	(1920, 1080) | 04. DEFAULT constraint.mp4
+	(1920, 1080) | 05. PRIMARY KEY Constraints.mp4
+	(1920, 1080) | 06. PRIMARY KEY Constraints on multiple columns.mp4
+	(1920, 1080) | 07. FOREIGN KEY Constraints.mp4
+	(1920, 1080) | 08. Tables without foreign key constraints.mp4
+	(1920, 1080) | 09. Creating foreign key constraints.mp4
+	(1920, 1080) | 10. Foreign keys maintains referential data integrity.mp4
+	(1920, 1080) | 11. Drop a constraint.mp4
+	(1920, 1080) | 12. Add or update foreign key constraint on existing table.mp4
+	(1920, 1080) | 13. CHECK constraint - An Introduction.mp4
+	(1920, 1080) | 14. CHECK constraint - Add to new table.mp4
+	(1920, 1080) | 15. CHECK constraint - Add, Rename, Drop on existing table.mp4
+13. PostgreSQL Sequences
+	(1920, 1080) | 01. Create a sequence, advance a sequence, get current value, set value.mp4
+	(1920, 1080) | 02. Restart, rename a sequence, and use pgAdmin to alter a sequence.mp4
+	(1920, 1080) | 03. Create a sequence with START WITH, INCREMENT, MINVALUE and MAXVALUE.mp4
+	(1920, 1080) | 04. Create a sequence using a specific data type.mp4
+	(1920, 1080) | 05. Creating a descending sequence, and CYCLE sequence.mp4
+	(1920, 1080) | 06. Delete a sequence.mp4
+	(1920, 1080) | 07. Attach a sequence to a table column.mp4
+	(1920, 1080) | 08. List all sequences in a database.mp4
+	(1920, 1080) | 09. Share one sequence between two tables.mp4
+	(1920, 1080) | 10. Create an alphanumeric sequence.mp4
+14. String Functions
+	(1920, 1080) | 01. UPPER, LOWER and INITCAP.mp4
+	(1920, 1080) | 02. LEFT and RIGHT.mp4
+	(1920, 1080) | 03. REVERSE.mp4
+	(1920, 1080) | 04. SPLIT_PART.mp4
+	(1920, 1080) | 05. TRIM, BTRIM, LTRIM and RTRIM.mp4
+	(1920, 1080) | 06. LPAD and RPAD.mp4
+	(1920, 1080) | 07. LENGTH.mp4
+	(1920, 1080) | 08. POSITION.mp4
+	(1920, 1080) | 09. STRPOS.mp4
+	(1920, 1080) | 10. SUBSTRING.mp4
+	(1920, 1080) | 11. REPEAT.mp4
+	(1920, 1080) | 12. REPLACE.mp4
+15. Aggregate functions
+	(1920, 1080) | 01. Counting results via COUNT function.mp4
+	(1920, 1080) | 03. Sum with SUM function.mp4
+	(1920, 1080) | 04. MIN and MAX functions.mp4
+	(1920, 1080) | 05. GREATEST AND LEAST functions.mp4
+	(1920, 1080) | 07. Average with AVG function.mp4
+	(1920, 1080) | 08. Combining Columns using Mathematical operators.mp4
+16. Using DATETIME functions
+	(1920, 1080) | 01. Datetimes data types.mp4
+	(1920, 1080) | 02. System Month Date settings.mp4
+	(1920, 1080) | 03. Time of day formats and inputs.mp4
+	(1920, 1080) | 04. Strings to Dates conversions.mp4
+	(1920, 1080) | 05. Using TO_TIMESTAMP function.mp4
+	(1920, 1080) | 06. Formatting Dates.mp4
+	(1920, 1080) | 07. Date construction functions.mp4
+	(1920, 1080) | 08. Using MAKE_INTERVAL function.mp4
+	(1920, 1080) | 09. Using MAKE_TIMESTAMPTZ function.mp4
+	(1920, 1080) | 10. Date Value Extractors functions.mp4
+	(1920, 1080) | 11. Using math operators with dates.mp4
+	(1920, 1080) | 12. OVERLAPS Operator.mp4
+	(1920, 1080) | 13. Date Time Functions.mp4
+	(1920, 1080) | 14. PostgreSQL Date Time Functions.mp4
+	(1920, 1080) | 15. AGE function.mp4
+	(1920, 1080) | 16. CURRENT_DATE function.mp4
+	(1920, 1080) | 17. CURRENT_TIME function.mp4
+	(1920, 1080) | 18. Date accuracy with EPOCH.mp4
+	(1920, 1080) | 19. Using Date, time, timestamp in tables.mp4
+	(1920, 1080) | 20. View and set timezones.mp4
+	(1920, 1080) | 21. How to handle timezones.mp4
+	(1920, 1080) | 22. date_part function.mp4
+	(1920, 1080) | 23. date_trunc function.mp4
+17. Grouping Data
+	(1920, 1080) | 01. Using GROUP BY.mp4
+	(1920, 1080) | 02. Using GROUP BY with multiple columns, ORDER BY.mp4
+	(1920, 1080) | 03. Order of execution in GROUP BY clause.mp4
+	(1920, 1080) | 04. Using HAVING.mp4
+	(1920, 1080) | 05. Order of execution in HAVING clause.mp4
+	(1920, 1080) | 06. HAVING vs WHERE.mp4
+	(1920, 1080) | 07. Handling NULL values with GROUP BY.mp4
+18. Joining Multiple Tables
+	(1920, 1080) | 01. INNER joins.mp4
+	(1920, 1080) | 02. INNER joins with USING.mp4
+	(1920, 1080) | 03. INNER joins with filter data Part 1.mp4
+	(1920, 1080) | 04. INNER joins with filter data Part 2.mp4
+	(1920, 1080) | 05. INNER joins with filter data Part 3.mp4
+	(1920, 1080) | 06. INNER joins with different data type columns.mp4
+	(1920, 1080) | 07. LEFT joins Part 1.mp4
+	(1920, 1080) | 08. LEFT joins Part 2.mp4
+	(1920, 1080) | 09. LEFT joins Part 3.mp4
+	(1920, 1080) | 10. LEFT joins Part 4.mp4
+	(1920, 1080) | 11. RIGHT joins.mp4
+	(1920, 1080) | 12. RIGHT joins Part 2.mp4
+	(1920, 1080) | 13. FULL Joins.mp4
+	(1920, 1080) | 14. Joining multiple tables.mp4
+	(1920, 1080) | 15. Self Joins Part 1.mp4
+	(1920, 1080) | 16. Self Joins Part 2.mp4
+	(1920, 1080) | 17. CROSS Joins.mp4
+	(1920, 1080) | 18. Natural Joins Part 1.mp4
+	(1920, 1080) | 19. Natural Joins Part 2.mp4
+	(1920, 1080) | 20. Append tables with different columns.mp4
+19. Combining queries together
+	(1920, 1080) | 01. Combine results sets with UNION.mp4
+	(1920, 1080) | 02. UNION with filters and conditions.mp4
+	(1920, 1080) | 03. UNION tables with different number of columns.mp4
+	(1920, 1080) | 04. INTERSECT with tables.mp4
+	(1920, 1080) | 05. EXCEPT with tables.mp4
+20. PostgreSQL Schemas
+	(1920, 1080) | 01. What is a Schema.mp4
+	(1920, 1080) | 02. Schema Operations (AddAlterDelete schemas).mp4
+	(1920, 1080) | 03. Schema Hierarchy.mp4
+	(1920, 1080) | 04. Move a table to a new schema.mp4
+	(1920, 1080) | 05. Schema search path.mp4
+	(1920, 1080) | 06. Alter a schema ownership.mp4
+	(1920, 1080) | 07. Duplicate a schema along with all data.mp4
+	(1920, 1080) | 08. What is a system catalog schema.mp4
+	(1920, 1080) | 09. Compare tables and columns in two schemas.mp4
+	(1920, 1080) | 10. Schemas and Privileges.mp4
+21. Exploring array functions
+	(1920, 1080) | 01. Constructing arrays and ranges.mp4
+	(1920, 1080) | 02. Using comparison operators.mp4
+	(1920, 1080) | 03. Using inclusion operators.mp4
+	(1920, 1080) | 04. Array constructions.mp4
+	(1920, 1080) | 05. Array metadata functions.mp4
+	(1920, 1080) | 06. Array search functions.mp4
+	(1920, 1080) | 07. Array modification functions.mp4
+	(1920, 1080) | 08. Array comparison with IN, ALL, ANY and SOME.mp4
+	(1920, 1080) | 09. Formatting and converting an array.mp4
+	(1920, 1080) | 10. Using arrays in tables.mp4
+	(1920, 1080) | 11. Insert data into arrays.mp4
+	(1920, 1080) | 12. Query array data.mp4
+	(1920, 1080) | 13. Modifying array data.mp4
+	(1920, 1080) | 14. Array Dimensions are ignored!.mp4
+	(1920, 1080) | 15. Display all array elements.mp4
+	(1920, 1080) | 16. Using Multi-dimensional arrays.mp4
+	(1920, 1080) | 17. Array vs JSONB.mp4
+22. JSON with PostgreSQL
+	(1920, 1080) | 01. What is JSON.mp4
+	(1920, 1080) | 02. JSON Syntax.mp4
+	(1920, 1080) | 03. JSON and JSONB data types.mp4
+	(1920, 1080) | 04. Exploring JSON objects.mp4
+	(1920, 1080) | 05. Create our first table with JSONB data type.mp4
+	(1920, 1080) | 06. Update and Delete JSON Data.mp4
+	(1920, 1080) | 07. Create JSON from tables.mp4
+	(1920, 1080) | 08. Use json_agg to aggregate data.mp4
+	(1920, 1080) | 09. Build a JSON array.mp4
+	(1920, 1080) | 10. Creating a document from data.mp4
+	(1920, 1080) | 11. Null Values in JSON documents.mp4
+	(1920, 1080) | 13. Getting information from JSON documents.mp4
+	(1920, 1080) | 14. The Existence Operator.mp4
+	(1920, 1080) | 15. The Containment Operator.mp4
+	(1920, 1080) | 16. JSON search with PostgreSQL functions.mp4
+	(1920, 1080) | 17. Indexing on JSONB.mp4
+23. Indexes and Performance Optimization
+	(1920, 1080) | 01. What is an index.mp4
+	(1920, 1080) | 02. Create an index.mp4
+	(1920, 1080) | 03. Create unique indexes.mp4
+	(1920, 1080) | 04. List all indexes.mp4
+	(1920, 1080) | 05. Size of the table index.mp4
+	(1920, 1080) | 06. List counts of all indexes.mp4
+	(1920, 1080) | 07. Drop a index.mp4
+	(1920, 1080) | 08. SQL Statement execution process.mp4
+	(1920, 1080) | 09. SQL statement execution stages.mp4
+	(1920, 1080) | 10. The query optimizer.mp4
+	(1920, 1080) | 11. Optimizer node types.mp4
+	(1920, 1080) | 12. Sequential Nodes.mp4
+	(1920, 1080) | 13. Index Nodes.mp4
+	(1920, 1080) | 14. Join Nodes.mp4
+	(1920, 1080) | 15. Index Types - B-Tree Index.mp4
+	(1920, 1080) | 16. Hash Index.mp4
+	(1920, 1080) | 17. BRIN index.mp4
+	(1920, 1080) | 18. GIN Index.mp4
+	(1920, 1080) | 19. The EXPLAIN statement.mp4
+	(1920, 1080) | 20. EXPLAIN output options.mp4
+	(1920, 1080) | 21. Using EXPLAIN ANALYZE.mp4
+	(1920, 1080) | 22. Understanding query cost model.mp4
+	(1920, 1080) | 23. Index are not free.mp4
+	(1920, 1080) | 24. Indexes for sorted output.mp4
+	(1920, 1080) | 25. Using multiple indexes on a single query.mp4
+	(1920, 1080) | 26. Execution plans depends on input values.mp4
+	(1920, 1080) | 27. Using organized vs random data.mp4
+	(1920, 1080) | 28. Try to use index only scan.mp4
+	(1920, 1080) | 29. Partial indexes.mp4
+	(1920, 1080) | 30. Expression Index.mp4
+	(1920, 1080) | 31. Adding data while indexing.mp4
+	(1920, 1080) | 32. Invalidating an index.mp4
+	(1920, 1080) | 33. Rebuilding an index.mp4
+24. All about Views
+	(1920, 1080) | 01. Introduction to views.mp4
+	(1920, 1080) | 02. Creating a view.mp4
+	(1920, 1080) | 03. Rename a view.mp4
+	(1920, 1080) | 04. Delete a view.mp4
+	(1920, 1080) | 05. Using filters with views.mp4
+	(1920, 1080) | 06. A view with UNION of multiple tables.mp4
+	(1920, 1080) | 07. Connecting multiple tables with a single view.mp4
+	(1920, 1080) | 08. Re-arrange columns in a view.mp4
+	(1920, 1080) | 09. Delete a column in a view.mp4
+	(1920, 1080) | 10. Add a column in a view.mp4
+	(1920, 1080) | 11. Regular views are dynamic.mp4
+	(1920, 1080) | 12. What is an updatable view.mp4
+	(1920, 1080) | 13. An updatable view with CRUD operations.mp4
+	(1920, 1080) | 14. Updatable views using WITH CHECK OPTION.mp4
+	(1920, 1080) | 15. Updatable views using WITH LOCAL and CASCADED CHECK OPTION.mp4
+	(1920, 1080) | 16. What is a Materialized View.mp4
+	(1920, 1080) | 17. Creating a materialized view.mp4
+	(1920, 1080) | 18. Drop a materialized view.mp4
+	(1920, 1080) | 19. Changing materialized view data.mp4
+	(1920, 1080) | 20. How to check if a materialized view is populated or not.mp4
+	(1920, 1080) | 21. Refreshing data in materialize views.mp4
+	(1920, 1080) | 22. Why not use a table instead of materialized view.mp4
+	(1920, 1080) | 23. The downsides of using materialized views.mp4
+	(1920, 1080) | 24. Using materialized view for websites page analysis.mp4
+	(1920, 1080) | 25. List all materialized views by a SELECT statement.mp4
+	(1920, 1080) | 26. List materialized views with no unique index.mp4
+25. Fun with subqueries
+	(1920, 1080) | 02. Subqueries with WHERE Clause.mp4
+	(1920, 1080) | 03. Subquery with IN operator.mp4
+	(1920, 1080) | 04. Subquery with JOINs.mp4
+	(1920, 1080) | 06. Order entries in UNION without using ORDER BY.mp4
+	(1920, 1080) | 07. Subquery with an alias.mp4
+	(1920, 1080) | 08. A SELECT without a FROM.mp4
+	(1920, 1080) | 09. Correlated Queries.mp4
+	(1920, 1080) | 10. SELECT.. IN (Subquery).mp4
+	(1920, 1080) | 11. Using ANY with subquery.mp4
+	(1920, 1080) | 12. Using ALL with subquery.mp4
+	(1920, 1080) | 13. Subquery using EXISTS.mp4
+26. Common Table Expressions (CTE)
+	(1920, 1080) | 01. Introduction to CTEs.mp4
+	(1920, 1080) | 02. CTE query examples.mp4
+	(1920, 1080) | 03. Combine CTE with a table.mp4
+	(1920, 1080) | 05. Simultaneously DELETE INSERT via CTE.mp4
+	(1920, 1080) | 06. Recursive CTEs.mp4
+	(1920, 1080) | 07. Parent-child relationship via recursive CTE.mp4
+27. Grouping sets
+	(1920, 1080) | 01. Introduction to summarization.mp4
+	(1920, 1080) | 02. Subtotals on group sets.mp4
+	(1920, 1080) | 03. Adding subtotal with ROLLUP.mp4
+	(1920, 1080) | 04. Using GROUPING with ROLLUP.mp4
+28. Window Functions
+	(1920, 1080) | 01. Introduction to Window Functions.mp4
+	(1920, 1080) | 02. Analyze Global Trades Data.mp4
+	(1920, 1080) | 03. Using aggregate functions.mp4
+	(1920, 1080) | 04. GROUP BY ROLLUP.mp4
+	(1920, 1080) | 05. ROLLUP - Grouping multiple columns.mp4
+	(1920, 1080) | 06. GROUP BY CUBE.mp4
+	(1920, 1080) | 07. GROUP BY GROUPING SETS.mp4
+	(1920, 1080) | 08. Query performance check.mp4
+	(1920, 1080) | 09. Using FILTER clause.mp4
+	(1920, 1080) | 10. Using Window Functions.mp4
+	(1920, 1080) | 11. Partitioning the data.mp4
+	(1920, 1080) | 12. Set data into millions format.mp4
+	(1920, 1080) | 13. Ordering inside window.mp4
+	(1920, 1080) | 14. Sliding dynamic windows.mp4
+	(1920, 1080) | 15. Understanding window frames.mp4
+	(1920, 1080) | 16. ROWS and RANGE indicators.mp4
+	(1920, 1080) | 17. Using WINDOW.mp4
+	(1920, 1080) | 18. Using WINDOW with ROWS BETWEEN.mp4
+	(1920, 1080) | 19. RANK and DENSE_RANK functions.mp4
+	(1920, 1080) | 20. NTILE function.mp4
+	(1920, 1080) | 21. LEAD and LAG functions.mp4
+	(1920, 1080) | 22. FIRST_VALUE, LAST_VALUE and NTH_value functions.mp4
+	(1920, 1080) | 23. ROW_NUMBER function.mp4
+	(1920, 1080) | 24. Finding Correlations.mp4
+	(1920, 1080) | 25. ROW_NUMBER() - Window with Partition datasets.mp4
+	(1920, 1080) | 26. ROW_NUMBER() - Reverse fields with order by.mp4
+	(1920, 1080) | 27. ROW_NUMBER() - Find Nth record.mp4
+	(1920, 1080) | 28. ROW_NUMBER() - Find DISTINCT with subquery.mp4
+	(1920, 1080) | 29. ROW_NUMBER() - Pagination technique.mp4
+	(1920, 1080) | 30. Using OVER() to calculate percentage.mp4
+	(1920, 1080) | 31. Calculate difference compared to average.mp4
+	(1920, 1080) | 32. Calculating cumulative totals.mp4
+	(1920, 1080) | 33. Using LEAD to compare with next values.mp4
+	(1920, 1080) | 34. Comparing with least number.mp4
+	(1920, 1080) | 35. Window Function Summary.mp4
+	(1920, 1080) | 36. Planning tips on using Window Functions.mp4
+	(1920, 1080) | 37. Difference between RANK and DENSE_RANK.mp4
+	(1920, 1080) | 38. Getting RANK to compute group and global ranks.mp4
+	(1920, 1080) | 39. Using PARTITION BY for group averages.mp4
+	(1920, 1080) | 40. Using WITH clause to create your own data.mp4
+	(1920, 1080) | 41. Using WITH clause to set ORDER BY values.mp4
+	(1920, 1080) | 42. DELETE and INSERT in one query using WITH.mp4
+29. Using regular expressions for text patterns
+	(1920, 1080) | 01. Text to structured data.mp4
+	(1920, 1080) | 02. Regular expressions notations table.mp4
+	(1920, 1080) | 03. SIMILAR TO operator.mp4
+	(1920, 1080) | 04. POSIX regular expressions.mp4
+	(1920, 1080) | 05. SUBSTRING with regular expressions.mp4
+	(1920, 1080) | 06. REGEXP_MATCHES Function.mp4
+	(1920, 1080) | 07. REGEXP_REPLACE Function.mp4
+	(1920, 1080) | 08. REGEXP_SPLIT_TO_TABLE Function.mp4
+	(1920, 1080) | 09. REGEXP_SPLIT_TO_ARRAY function.mp4
+30. Powerful text searches in PostgreSQL
+	(1920, 1080) | 01. The Good Ol' Text Search.mp4
+	(1920, 1080) | 02. Introducing tsvector.mp4
+	(1920, 1080) | 03. Using tsquery with operators.mp4
+	(1920, 1080) | 04. Full text search within a table.mp4
+	(1920, 1080) | 05. Setup presidents speeches data.mp4
+	(1920, 1080) | 06. Analyzing presidents speeches text data.mp4
+	(1920, 1080) | 07. Ranking and Normalizing text results.mp4
+31. Table Partitions
+	(1920, 1080) | 01. What is a partition.mp4
+	(1920, 1080) | 02. When a partition can be used.mp4
+	(1920, 1080) | 03. Table inheritance.mp4
+	(1920, 1080) | 04. Partition types.mp4
+	(1920, 1080) | 05. Partition by Range.mp4
+	(1920, 1080) | 06. Partition by List.mp4
+	(1920, 1080) | 07. Partition by Hash.mp4
+	(1920, 1080) | 08. DEFAULT Partition.mp4
+	(1920, 1080) | 09. Multi-level partitioning.mp4
+	(1920, 1080) | 10. Partition maintenance.mp4
+	(1920, 1080) | 11. ALTERing the partition bounds.mp4
+	(1920, 1080) | 12. Partition Indexes.mp4
+	(1920, 1080) | 13. Partition pruning.mp4
+	(1920, 1080) | 14. Determining a field for partition over.mp4
+	(1920, 1080) | 15. Sizing the partition.mp4
+	(1920, 1080) | 16. Partitioning Advantages.mp4
+	(1920, 1080) | 17. Common partitioning mistakes.mp4
+32. Server Programming
+	(1920, 1080) | 01. PostgreSQL as a development platform.mp4
+	(1920, 1080) | 02. Procedural languages.mp4
+	(1920, 1080) | 03. Keep the data on the server!.mp4
+	(1920, 1080) | 04. Functions vs stored procedures.mp4
+	(1920, 1080) | 05. User-defined functions.mp4
+	(1920, 1080) | 06. Structure of a function.mp4
+33. Functions with SQL language
+	(1920, 1080) | 01. Creating our first SQL function.mp4
+	(1920, 1080) | 02. Introducing dollar quoting.mp4
+	(1920, 1080) | 03. Function returning no values.mp4
+	(1920, 1080) | 04. Function returning a single value.mp4
+	(1920, 1080) | 05. Function returning a single value Part 2.mp4
+	(1920, 1080) | 06. Function returning a single value Part 3.mp4
+	(1920, 1080) | 07. Function using parameters.mp4
+	(1920, 1080) | 08. Function using parameters Part 2.mp4
+	(1920, 1080) | 09. Function using parameters Part 3.mp4
+	(1920, 1080) | 10. Function using parameters Part 4.mp4
+	(1920, 1080) | 11. Function returning a composite.mp4
+	(1920, 1080) | 12. Function returning multiple rows.mp4
+	(1920, 1080) | 13. Function returning a table.mp4
+	(1920, 1080) | 14. Function - order matters!.mp4
+	(1920, 1080) | 15. Function as a table source.mp4
+	(1920, 1080) | 16. Function parameter modes.mp4
+	(1920, 1080) | 17. Function parameters with default values.mp4
+	(1920, 1080) | 18. Function based on views.mp4
+	(1920, 1080) | 19. Drop a function.mp4
+34. Functions with PLpgSQL language
+	(1920, 1080) | 01. Introduction to PLpgSQL language.mp4
+	(1920, 1080) | 02. PLpgSQL vs SQL.mp4
+	(1920, 1080) | 03. Structure of a PLpgSQL function.mp4
+	(1920, 1080) | 04. PLpgSQL block structure.mp4
+	(1920, 1080) | 05. Declaring variables.mp4
+	(1920, 1080) | 06. Declaring variables via ALIAS FOR.mp4
+	(1920, 1080) | 07. Declaring variables in function.mp4
+	(1920, 1080) | 08. Variable initializing timing.mp4
+	(1920, 1080) | 09. Copying data types.mp4
+	(1920, 1080) | 10. Assigning variables from query.mp4
+	(1920, 1080) | 11. Using IN, OUT without RETURNS.mp4
+	(1920, 1080) | 12. Variables in block and subblock.mp4
+	(1920, 1080) | 13. How to return query results.mp4
+	(1920, 1080) | 14. Control Structures - IF statement.mp4
+	(1920, 1080) | 15. Using IF with table data.mp4
+	(1920, 1080) | 16. CASE Statement.mp4
+	(1920, 1080) | 17. Searched CASE statement.mp4
+	(1920, 1080) | 18. LOOP statement.mp4
+	(1920, 1080) | 19. FOR Loops.mp4
+	(1920, 1080) | 20. FOR Loops iterate over result set.mp4
+	(1920, 1080) | 21. CONTINUE statement.mp4
+	(1920, 1080) | 22. FOREACH loop with arrays.mp4
+	(1920, 1080) | 23. WHILE loop.mp4
+	(1920, 1080) | 24. Using RETURN QUERY.mp4
+	(1920, 1080) | 25. Returning a table.mp4
+	(1920, 1080) | 26. Using RETURN NEXT.mp4
+	(1920, 1080) | 27. Error and exception handling.mp4
+	(1920, 1080) | 28. Exception - Too many rows.mp4
+	(1920, 1080) | 29. Using SQLSTATE codes for exception handling.mp4
+	(1920, 1080) | 30. Exception with data exception errors.mp4
+35. Exploring Stored Procedures
+	(1920, 1080) | 01. Functions vs Stored Procedures.mp4
+	(1920, 1080) | 02. Create a transactions.mp4
+	(1920, 1080) | 03. Understanding the use of stored procedures.mp4
+	(1920, 1080) | 04. Returning a value.mp4
+	(1920, 1080) | 05. Drop a procedure.mp4
+36. PostgreSQL Triggers
+	(1920, 1080) | 02. What is a trigger.mp4
+	(1920, 1080) | 03. Types of triggers.mp4
+	(1920, 1080) | 04. Trigger table.mp4
+	(1920, 1080) | 05. Pros and Cons of triggers.mp4
+	(1920, 1080) | 06. Trigger key points.mp4
+	(1920, 1080) | 07. Steps to create a trigger.mp4
+	(1920, 1080) | 08. Data auditing with a trigger.mp4
+	(1920, 1080) | 09. Bind a function to a table with trigger.mp4
+	(1920, 1080) | 10. Modify data at INSERT event.mp4
+	(1920, 1080) | 11. View triggers variables.mp4
+	(1920, 1080) | 12. Disallow DELETE on a table.mp4
+	(1920, 1080) | 13. Disallow TRUNCATE on a table.mp4
+	(1920, 1080) | 14. Creating an audit trigger.mp4
+	(1920, 1080) | 15. Creating conditional triggers.mp4
+	(1920, 1080) | 16. Disallow data change on primary key.mp4
+	(1920, 1080) | 17. Use triggers very cautiously.mp4
+	(1920, 1080) | 18. What is an event trigger.mp4
+	(1920, 1080) | 19. Event triggers usage scenarios.mp4
+	(1920, 1080) | 20. Creating event triggers.mp4
+	(1920, 1080) | 21. Event trigger events and variables.mp4
+	(1920, 1080) | 22. Creating an audit event trigger.mp4
+	(1920, 1080) | 23. Prevent schema changes.mp4
+	(1920, 1080) | 24. Dropping a trigger.mp4
+37. Using Cursors
+	(1920, 1080) | 01. Understanding row by row operations.mp4
+	(1920, 1080) | 02. Cursors and procedural languages.mp4
+	(1920, 1080) | 03. Steps to create a cursor.mp4
+	(1920, 1080) | 04. Creating a cursor.mp4
+	(1920, 1080) | 05. Opening a cursor.mp4
+	(1920, 1080) | 06. Using a cursor.mp4
+	(1920, 1080) | 07. Updating data.mp4
+	(1920, 1080) | 08. Closing a cursor.mp4
+	(1920, 1080) | 09. Creating a PLPGSQL Cursor.mp4
+	(1920, 1080) | 10. Using a parametric cursor via function.mp4
+38. Creating Crosstab Reports
+	(1920, 1080) | 01. What is a crosstab report.mp4
+	(1920, 1080) | 02. Installing the tablefunc extension.mp4
+	(1920, 1080) | 03. Creating a crosstab report - Student Rankings.mp4
+	(1920, 1080) | 04. Orders matters in crosstab reports.mp4
+	(1920, 1080) | 05. Pivoting with Rainfalls data.mp4
+	(1920, 1080) | 06. Pivoting rows and columns.mp4
+	(1920, 1080) | 07. Matrix report via a query.mp4
+	(1920, 1080) | 08. Aggregate over filter.mp4
+	(1920, 1080) | 09. Static to dynamic pivots.mp4
+	(1920, 1080) | 10. Dynamic pivot query via JSON.mp4
+	(1920, 1080) | 11. Dynamic pivot table columns.mp4
+	(1920, 1080) | 12. Interactive client-side pivot.mp4
+	(1920, 1080) | 13. Handling missing values.mp4
+39. Internationalization
+	(1920, 1080) | 01. Global Character Set Support.mp4
+	(1920, 1080) | 02. Client and Server Encoding.mp4
+40. PostgreSQL Transactions
+	(1920, 1080) | 01. What is a transaction.mp4
+	(1920, 1080) | 02. How SQL protect database during transaction.mp4
+	(1920, 1080) | 03. ACID Database.mp4
+	(1920, 1080) | 04. Transaction setup.mp4
+	(1920, 1080) | 05. Transaction analysis.mp4
+	(1920, 1080) | 06. How to fix aborted transaction.mp4
+	(1920, 1080) | 07. How to fix transactions on crash.mp4
+	(1920, 1080) | 08. Partial transaction rollback with savepoints.mp4
+	(1920, 1080) | 09. Using SAVEPOINT with transaction.mp4
+41. Using Northwind Database
+	(1920, 1080) | 01. Using Northwind database.mp4
+	(1920, 1080) | 02. Orders shipping to USA or France.mp4
+	(1920, 1080) | 03. Total numbers of orders shipped to USA or France.mp4
+	(1920, 1080) | 04. Orders shipped to latin america.mp4
+	(1920, 1080) | 05. Show total order amount for each order.mp4
+	(1920, 1080) | 06. First the oldest and latest order date.mp4
+	(1920, 1080) | 07. Total products in each categories.mp4
+	(1920, 1080) | 08. List products that needs re-ordering.mp4
+	(1920, 1080) | 09. Freight analysis.mp4
+	(1920, 1080) | 10. Customers with no orders.mp4
+	(1920, 1080) | 11. Top customers with total orders amount.mp4
+	(1920, 1080) | 12. Orders with many lines of ordered items.mp4
+	(1920, 1080) | 13. Orders with double entry line items.mp4
+	(1920, 1080) | 14. Late shipped orders by employees.mp4
+	(1920, 1080) | 15. Countries with customers or suppliers.mp4
+	(1920, 1080) | 16. Countries with customers or suppliers - Using CTE.mp4
+	(1920, 1080) | 17. Customers with multiple orders.mp4
+	(1920, 1080) | 18. First order from each country.mp4
+42. Using Human Resource (hr) database
+	(1920, 1080) | 01. Human Resources Database Structure.mp4
+	(1920, 1080) | 02. Quick overview of all tables.mp4
+	(1920, 1080) | 03. Quick overview of all tables Part 2.mp4
+	(1920, 1080) | 04. Get highest, lowest, total, and average salaries of employees.mp4
+	(1920, 1080) | 05. Difference bw highest and lowest salaries by job_id.mp4
+	(1920, 1080) | 06. Get lowest paid salaries by each manager.mp4
+	(1920, 1080) | 07. Average salary for each department with more than 10 employees.mp4
+	(1920, 1080) | 08. Average salary for each post excluding programmer.mp4
+	(1920, 1080) | 09. Maximum salary for each post where salary is at or above $5000.mp4
+	(1920, 1080) | 10. Using an alias name with columns.mp4
+	(1920, 1080) | 11. Compute 15% of salary for all employees.mp4
+	(1920, 1080) | 12. To list all employees IDs within each job_id group.mp4
+	(1920, 1080) | 13. Discard characters from employees email address.mp4
+	(1920, 1080) | 14. List all employees with first_name starts with letters A, C or M.mp4
+	(1920, 1080) | 15. String manipulation with upper, lower and initcap functions.mp4
+	(1920, 1080) | 16. Using SUBSTRING to get portion of string data.mp4
+	(1920, 1080) | 17. Get unique designations in employees table.mp4
+	(1920, 1080) | 18. Select employees with particular department id only.mp4
+	(1920, 1080) | 19. Select employees not in range.mp4
+	(1920, 1080) | 20. Find Letter C in last_name at 3rd or greater position.mp4
+	(1920, 1080) | 21. Update phone_number with your strings.mp4
+	(1920, 1080) | 22. Get the monthly salary of each employees.mp4
+	(1920, 1080) | 23. Calculate average salary with total number of employees.mp4
+	(1920, 1080) | 24. find employees whose names contains exactly six characters.mp4
+43. Exploring Stock Markets Data
+	(1920, 1080) | 02. Select first or last records in a table.mp4
+	(1920, 1080) | 03. Get first or last record per each group.mp4
+	(1920, 1080) | 04. How to calculate cube root in PostgreSQL.mp4
+44. Managing PostgreSQL security
+	(1920, 1080) | 01. Security concepts and and levels.mp4
+	(1920, 1080) | 02. Instance Level Security.mp4
+	(1920, 1080) | 03. Instance Level Security - Add users to roles.mp4
+	(1920, 1080) | 04. Use pgAdmin to create roles.mp4
+	(1920, 1080) | 05. Database Level Security.mp4
+	(1920, 1080) | 06. Schema Level Security.mp4
+	(1920, 1080) | 07. Table Level Security.mp4
+	(1920, 1080) | 08. Column Level Security.mp4
+	(1920, 1080) | 09. Row Level Security.mp4
+	(1920, 1080) | 10. Using CURRENT_USER with RLS.mp4
+	(1920, 1080) | 11. Row level policy for application users.mp4
+	(1920, 1080) | 12. DROP a policy.mp4
+	(1920, 1080) | 13. Inspecting permissions.mp4
+	(1920, 1080) | 14. Row Level Security Performance.mp4
+	(1920, 1080) | 15. Encrypted data in columns.mp4
+45. PostgreSQL Utilities - psql
+	(1920, 1080) | 01. Connect to local or remote database.mp4
+	(1920, 1080) | 02. Switch connection to a new database.mp4
+	(1920, 1080) | 03. List all databases and tables.mp4
+	(1920, 1080) | 04. List all table space, schemas, and indices.mp4
+	(1920, 1080) | 05. List all sequences, roles, data types, domain data types.mp4
+	(1920, 1080) | 06. Describe a table.mp4
+	(1920, 1080) | 07. Edit SQL commands in editor.mp4
+	(1920, 1080) | 08. Display command history, run commands from a file.mp4
+	(1920, 1080) | 09. Built-in syntax reference for commands.mp4
+	(1920, 1080) | 10. Represent NULL values on psql terminal.mp4
+	(1920, 1080) | 11. Make table layout funkey!.mp4
+	(1920, 1080) | 12. Repeatedly Execute a Query.mp4
+	(1920, 1080) | 13. Represent NULL Visibly.mp4
+	(1920, 1080) | 14. Turn on query execution time.mp4
+46. PostgreSQL Internals
+	(1920, 1080) | 01. List database users, and database sizes with and without indexes.mp4
+	(1920, 1080) | 02. List all database and schemas.mp4
+	(1920, 1080) | 03. List all tables and views.mp4
+	(1920, 1080) | 04. List all columns from a table.mp4
+	(1920, 1080) | 05. View system metadata via system information functions.mp4
+	(1920, 1080) | 06. View privileges information across tables.mp4
+	(1920, 1080) | 07. Using system Administration functions.mp4
+	(1920, 1080) | 08. Show all running queries.mp4
+	(1920, 1080) | 09. Terminate running and IDLE process.mp4
+	(1920, 1080) | 10. How to check live and dead rows in tables.mp4
+	(1920, 1080) | 11. File layout of PostgreSQL Tables.mp4
+47. Managing Tables
+	(1920, 1080) | 01. Using SELECT INTO to create a new table with joins.mp4
+	(1920, 1080) | 02. Duplicate a table with or without data.mp4
+	(1920, 1080) | 03. Import data from CSV files.mp4
+	(1920, 1080) | 04. Export Data to CSV files.mp4
+	(1920, 1080) | 05. Deleting duplicate records.mp4
+	(1920, 1080) | 09. Database operations and table size.mp4
+	(1920, 1080) | 10. Tracking table size.mp4
+	(1920, 1080) | 11. PostgreSQL autovacuum proces.mp4
+	(1920, 1080) | 12. Recovering unused space with VACUUM.mp4
+	(1920, 1080) | 13. Generated Columns.mp4
+48. Extended PostgreSQL
+	(1920, 1080) | 01. Create a custom index method.mp4
+	(1920, 1080) | 02. Create a user-defined aggregate function.mp4
